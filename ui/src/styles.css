@@ -54,6 +54,16 @@ a { color: var(--blue); }
 .content-panel { min-height: 210px; padding: 20px 2px; }
 .content-panel h2 { margin: 0 0 10px; font-size: 1.35rem; }
 .content-panel p { color: var(--muted); }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 10px; margin: 14px 0 20px; }
+.metric-card { min-width: 0; border: 1px solid var(--line); border-radius: 9px; background: var(--card); padding: 12px 14px; }
+.metric-card h3, .metric-card h4 { margin: 0; color: var(--muted); font-size: .78rem; font-weight: 650; }
+.metric-card p { margin: 5px 0 0; color: var(--ink); font-size: 1.12rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.usage-cell { display: inline-flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 76px; }
+.view-note, .table-caption { margin: 12px 0; color: var(--muted); }
+.solve-grid { grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); }
+caption { padding: 8px 0; text-align: left; font-weight: 650; }
+tbody th[scope="row"], tfoot th[scope="row"] { font-weight: 600; }
+tfoot { font-weight: 700; }
 .site-footer { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 16px; color: var(--muted); font-size: .82rem; }
 .site-footer p { margin: 4px 0; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }

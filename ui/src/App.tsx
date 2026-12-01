@@ -38,13 +38,13 @@ export function Footer({ data }: { data: Pick<AppData, "run_meta" | "manifest"> 
   );
 }
 
-function ActiveView({ tab }: { tab: TabId }) {
+function ActiveView({ tab, data }: { tab: TabId; data: AppData }) {
   switch (tab) {
-    case "overview": return <OverviewView />;
+    case "overview": return <OverviewView data={data} />;
     case "constraints": return <ConstraintsView />;
-    case "pms": return <PmsView />;
+    case "pms": return <PmsView data={data} />;
     case "scenarios": return <ScenariosView />;
-    case "calibration": return <CalibrationView />;
+    case "calibration": return <CalibrationView data={data} />;
   }
 }
 
@@ -151,7 +151,7 @@ export default function App() {
         aria-labelledby={`tab-${tabs[activeIndex]?.id ?? "overview"}`}
         tabIndex={0}
       >
-        <ActiveView tab={activeTab} />
+        <ActiveView tab={activeTab} data={data} />
       </section>
       <Footer data={data} />
     </main>
