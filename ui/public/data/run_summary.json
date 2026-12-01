@@ -1,0 +1,13 @@
+[
+  {
+    "status": "optimal",
+    "objective_usd": 21714337.242962357,
+    "financing_usd": 17345110.09430407,
+    "margin_funding_usd": 4369227.148658288,
+    "total_margin_usd": 1747690859.463315,
+    "horizon_days": 90,
+    "ell_bps": 100,
+    "pass_through_bps": 100,
+    "seed": 42
+  }
+]

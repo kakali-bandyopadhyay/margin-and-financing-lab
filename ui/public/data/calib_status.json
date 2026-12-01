@@ -1,0 +1,9 @@
+[
+  {
+    "status": "optimal",
+    "slack_capacity_usd": 0,
+    "slack_counterparty_usd": 0,
+    "slack_borrow_usd": 0,
+    "total_slack_usd": 0
+  }
+]

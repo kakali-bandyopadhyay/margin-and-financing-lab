@@ -1,0 +1,42 @@
+[
+  {
+    "pb_id": "PB_A",
+    "gross_usd": 1930667778,
+    "long_usd": 1010384825,
+    "short_usd": 920282953,
+    "net_usd": 90101872,
+    "capacity_usd": 3487260000,
+    "capacity_used_pct": 55.3634595068908,
+    "position_count": 80
+  },
+  {
+    "pb_id": "PB_B",
+    "gross_usd": 1085375263.4743679,
+    "long_usd": 560212404.4743679,
+    "short_usd": 525162859,
+    "net_usd": 35049545.47436784,
+    "capacity_usd": 1946380000,
+    "capacity_used_pct": 55.76379039418653,
+    "position_count": 49
+  },
+  {
+    "pb_id": "PB_C",
+    "gross_usd": 1510847983,
+    "long_usd": 703273095,
+    "short_usd": 807574888,
+    "net_usd": -104301793,
+    "capacity_usd": 2763915000,
+    "capacity_used_pct": 54.66333020371466,
+    "position_count": 56
+  },
+  {
+    "pb_id": "PB_D",
+    "gross_usd": 2912025250.525632,
+    "long_usd": 2098221442.5256321,
+    "short_usd": 813803808,
+    "net_usd": 1284417634.5256321,
+    "capacity_usd": 3948127000,
+    "capacity_used_pct": 73.75713219269876,
+    "position_count": 106
+  }
+]

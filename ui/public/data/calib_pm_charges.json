@@ -1,0 +1,102 @@
+[
+  {
+    "pm_id": "PM01",
+    "charge_phase1": 1043390.6238776766,
+    "charge_calibrated": 526339.0052018948,
+    "delta": -517051.61867578176,
+    "rank_phase1": 2,
+    "rank_calibrated": 2,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 210535602.08075792
+  },
+  {
+    "pm_id": "PM02",
+    "charge_phase1": 357324.63426801685,
+    "charge_calibrated": 210520.8926778372,
+    "delta": -146803.74159017965,
+    "rank_phase1": 4,
+    "rank_calibrated": 4,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 84208357.07113488
+  },
+  {
+    "pm_id": "PM03",
+    "charge_phase1": 466004.18142965226,
+    "charge_calibrated": 250620.19492884926,
+    "delta": -215383.986500803,
+    "rank_phase1": 3,
+    "rank_calibrated": 3,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 100248077.9715397
+  },
+  {
+    "pm_id": "PM04",
+    "charge_phase1": 331544.7787598497,
+    "charge_calibrated": 171964.16046462022,
+    "delta": -159580.6182952295,
+    "rank_phase1": 5,
+    "rank_calibrated": 5,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 68785664.18584809
+  },
+  {
+    "pm_id": "PM05",
+    "charge_phase1": 1528403.7387584553,
+    "charge_calibrated": 854912.7512461735,
+    "delta": -673490.9875122817,
+    "rank_phase1": 1,
+    "rank_calibrated": 1,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 341965100.4984694
+  },
+  {
+    "pm_id": "PM06",
+    "charge_phase1": 296064.2014255374,
+    "charge_calibrated": 147693.5044768913,
+    "delta": -148370.6969486461,
+    "rank_phase1": 6,
+    "rank_calibrated": 6,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 59077401.790756516
+  },
+  {
+    "pm_id": "PM07",
+    "charge_phase1": 90434.05889659548,
+    "charge_calibrated": 46690.83923702173,
+    "delta": -43743.21965957375,
+    "rank_phase1": 8,
+    "rank_calibrated": 8,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 18676335.69480869
+  },
+  {
+    "pm_id": "PM08",
+    "charge_phase1": 29225.756686623958,
+    "charge_calibrated": 27547.939734284137,
+    "delta": -1677.816952339821,
+    "rank_phase1": 10,
+    "rank_calibrated": 10,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 11019175.893713655
+  },
+  {
+    "pm_id": "PM09",
+    "charge_phase1": 148845.4227340357,
+    "charge_calibrated": 88192.95237834094,
+    "delta": -60652.470355694764,
+    "rank_phase1": 7,
+    "rank_calibrated": 7,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 35277180.95133638
+  },
+  {
+    "pm_id": "PM10",
+    "charge_phase1": 77989.75182184446,
+    "charge_calibrated": 36353.4214263601,
+    "delta": -41636.33039548436,
+    "rank_phase1": 9,
+    "rank_calibrated": 9,
+    "rank_change": 0,
+    "attributed_margin_calibrated_usd": 14541368.570544042
+  }
+]

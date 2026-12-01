@@ -1,0 +1,112 @@
+[
+  {
+    "pm_id": "PM01",
+    "usage_usd": 362511191.9932959,
+    "solo_margin_usd": 408205770.19655156,
+    "share": 0.19771614925019954,
+    "residual_usd": 54845057.55777471,
+    "attributed_margin_usd": 417356249.55107063,
+    "charge_usd": 1043390.6238776766,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM02",
+    "usage_usd": 110100409.74381256,
+    "solo_margin_usd": 244345963.97469044,
+    "share": 0.11834997594140304,
+    "residual_usd": 32829443.963394154,
+    "attributed_margin_usd": 142929853.70720673,
+    "charge_usd": 357324.63426801685,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM03",
+    "usage_usd": 154605917.85662127,
+    "solo_margin_usd": 236652327.8573009,
+    "share": 0.11462353154026172,
+    "residual_usd": 31795754.71523965,
+    "attributed_margin_usd": 186401672.5718609,
+    "charge_usd": 466004.18142965226,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM04",
+    "usage_usd": 115964065.57440281,
+    "solo_margin_usd": 123952755.40079539,
+    "share": 0.06003702856771663,
+    "residual_usd": 16653845.929537088,
+    "attributed_margin_usd": 132617911.5039399,
+    "charge_usd": 331544.7787598497,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM05",
+    "usage_usd": 510471952.1783972,
+    "solo_margin_usd": 750909846.2403877,
+    "share": 0.36370628264569077,
+    "residual_usd": 100889543.3249849,
+    "attributed_margin_usd": 611361495.5033821,
+    "charge_usd": 1528403.7387584553,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM06",
+    "usage_usd": 102163075.99708796,
+    "solo_margin_usd": 121040788.73802206,
+    "share": 0.05862660549841196,
+    "residual_usd": 16262604.573126998,
+    "attributed_margin_usd": 118425680.57021496,
+    "charge_usd": 296064.2014255374,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM07",
+    "usage_usd": 29677341.647541523,
+    "solo_margin_usd": 48351116.38162966,
+    "share": 0.02341906273965947,
+    "residual_usd": 6496281.91109667,
+    "attributed_margin_usd": 36173623.55863819,
+    "charge_usd": 90434.05889659548,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM08",
+    "usage_usd": 10172524.663680792,
+    "solo_margin_usd": 11296655.88010815,
+    "share": 0.005471581891025595,
+    "residual_usd": 1517778.0109687913,
+    "attributed_margin_usd": 11690302.674649583,
+    "charge_usd": 29225.756686623958,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM09",
+    "usage_usd": 49747636.6975553,
+    "solo_margin_usd": 72869862.76124348,
+    "share": 0.035294818724895344,
+    "residual_usd": 9790532.396058973,
+    "attributed_margin_usd": 59538169.09361428,
+    "charge_usd": 148845.4227340357,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "PM10",
+    "usage_usd": 24883835.31980586,
+    "solo_margin_usd": 46980013.08631704,
+    "share": 0.022754963200735903,
+    "residual_usd": 6312065.408931923,
+    "attributed_margin_usd": 31195900.728737783,
+    "charge_usd": 77989.75182184446,
+    "sum_attributed_minus_M": null
+  },
+  {
+    "pm_id": "TOTAL",
+    "usage_usd": 1470297951.6722012,
+    "solo_margin_usd": 2064605100.5170465,
+    "share": 1,
+    "residual_usd": 277392907.79111385,
+    "attributed_margin_usd": 1747690859.463315,
+    "charge_usd": 4369227.148658289,
+    "sum_attributed_minus_M": 0
+  }
+]

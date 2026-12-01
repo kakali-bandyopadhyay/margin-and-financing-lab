@@ -1,0 +1,86 @@
+{
+  "export_git_head": "b7afa0c",
+  "exported_at_utc": "2026-12-01T07:06:03.850937Z",
+  "files": {
+    "run_summary": {
+      "source": "reports/run_42/results/run_summary.csv",
+      "sha256": "56350263e9de29a0f3bc9fffd515fde90c188d5c037e2e960ebcb9b7fd913a3b",
+      "rows": 1
+    },
+    "alloc_by_pb": {
+      "source": "reports/run_42/tables/10_allocation_by_pb.csv",
+      "sha256": "ca384c67fff3e43e3b6bc3f650545bcc49c0541aff13d5dc34cdbab51bae55c1",
+      "rows": 4
+    },
+    "margin_by_pb": {
+      "source": "reports/run_42/tables/20_margin_by_pb.csv",
+      "sha256": "72634a987380a9e0cc2ccb71010fa346608d7c873a8faa4877b20964cd384831",
+      "rows": 4
+    },
+    "margin_by_family": {
+      "source": "reports/run_42/tables/21_margin_by_family.csv",
+      "sha256": "e26a99cc5d0c8aa106a1333988096522b7e6aeeeaecea880d0ba3eb34eb61a9c",
+      "rows": 25
+    },
+    "constraints": {
+      "source": "reports/run_42/tables/30_constraints.csv",
+      "sha256": "259b8a5415c731809c22feb29310e405dae921b474851a273403cbe3bb5266a3",
+      "rows": 184
+    },
+    "constraints_calib": {
+      "source": "reports/calib_42/calib_binding.csv",
+      "sha256": "a961bff72f249cec4373c04e4d775cc263d795082abe3e3d58c08f37b121d856",
+      "rows": 184
+    },
+    "pm_charges": {
+      "source": "reports/run_42/tables/40_pm_usage_charge.csv",
+      "sha256": "120917b7f8ce2b7eb2b0efbaed75cec918aceec43a84365b432f2f139437a6a9",
+      "rows": 11
+    },
+    "pm_exhibits": {
+      "source": "reports/run_42/tables/41_pm_exhibits.csv",
+      "sha256": "602e21af3c7eb50ce8625c0b2138bc83b191474f7aa11fd959650d9ed40042ca",
+      "rows": 10
+    },
+    "sensitivity": {
+      "source": "reports/run_42/tables/50_sensitivity.csv",
+      "sha256": "0def7e22706ba38b44a4f96c1369529e3d14db1587a9fbd4cd8f4e8bbf6b5257",
+      "rows": 8
+    },
+    "stress_summary": {
+      "source": "reports/stress_42/stress_summary.csv",
+      "sha256": "5ed7917d5a0923668ac5a97f6cb8ca1f90989df61c76d52f407736401fba2f4f",
+      "rows": 7
+    },
+    "stress_margin_by_pb": {
+      "source": "reports/stress_42/stress_margin_by_pb.csv",
+      "sha256": "b7d525d1a44436a039495dc317288f333d8b7555e993bbdd5071432e5cb043e2",
+      "rows": 28
+    },
+    "calib_targets": {
+      "source": "reports/calib_42/calibration_targets.csv",
+      "sha256": "3b109414b8978687d14d188ab6784af52f95dcfad4ab6b4dde49069000e081ee",
+      "rows": 7
+    },
+    "backtest": {
+      "source": "reports/calib_42/backtest.csv",
+      "sha256": "fea47463556eb32159c011123683ebe6ca3c344728b0e1532c94792a5eb4c95f",
+      "rows": 28
+    },
+    "calib_pm_charges": {
+      "source": "reports/calib_42/calib_pm_charges.csv",
+      "sha256": "b523e38d7a1f12b6455bda6bbdff599c8db843bdcc4b0ba413a6afc25ba288c5",
+      "rows": 10
+    },
+    "calib_status": {
+      "source": "reports/calib_42/calib_summary.csv",
+      "sha256": "a45369c3a3f9357915a178e7dd746bcfe6d27d7028d22a948946f02150d8b767",
+      "rows": 1
+    },
+    "run_meta": {
+      "source": "reports/run_42/run_meta.json",
+      "sha256": "eade2da4f562b7ebd6eabba1ec94dc21d3225f350f7d4a4b088d19bd3312618b",
+      "rows": null
+    }
+  }
+}

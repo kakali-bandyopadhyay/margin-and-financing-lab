@@ -1,0 +1,226 @@
+[
+  {
+    "scenario": "ST0",
+    "pb_id": "PB_A",
+    "margin_usd": 477120106.135151,
+    "gross_usd": 1930667778.0,
+    "capacity_usd": 3487260000.0,
+    "utilisation_pct": 55.3634595
+  },
+  {
+    "scenario": "ST0",
+    "pb_id": "PB_B",
+    "margin_usd": 211730389.0,
+    "gross_usd": 1085375263.4743679,
+    "capacity_usd": 1946380000.0,
+    "utilisation_pct": 55.7637904
+  },
+  {
+    "scenario": "ST0",
+    "pb_id": "PB_C",
+    "margin_usd": 293929811.4924746,
+    "gross_usd": 1510847983.0,
+    "capacity_usd": 2763915000.0,
+    "utilisation_pct": 54.6633302
+  },
+  {
+    "scenario": "ST0",
+    "pb_id": "PB_D",
+    "margin_usd": 764910552.8356894,
+    "gross_usd": 2912025250.525632,
+    "capacity_usd": 3948127000.0,
+    "utilisation_pct": 73.7571322
+  },
+  {
+    "scenario": "ST1a",
+    "pb_id": "PB_A",
+    "margin_usd": 554650954.800297,
+    "gross_usd": 2004086151.7386212,
+    "capacity_usd": 3487260000.0,
+    "utilisation_pct": 57.4687907
+  },
+  {
+    "scenario": "ST1a",
+    "pb_id": "PB_B",
+    "margin_usd": 211730389.0,
+    "gross_usd": 993849456.0506272,
+    "capacity_usd": 1946380000.0,
+    "utilisation_pct": 51.0614297
+  },
+  {
+    "scenario": "ST1a",
+    "pb_id": "PB_C",
+    "margin_usd": 304890146.3240575,
+    "gross_usd": 1516398595.0,
+    "capacity_usd": 2763915000.0,
+    "utilisation_pct": 54.8641545
+  },
+  {
+    "scenario": "ST1a",
+    "pb_id": "PB_D",
+    "margin_usd": 831912324.0,
+    "gross_usd": 2924582072.2107515,
+    "capacity_usd": 3948127000.0,
+    "utilisation_pct": 74.0751772
+  },
+  {
+    "scenario": "ST1b",
+    "pb_id": "PB_A",
+    "margin_usd": 540504585.7172345,
+    "gross_usd": 1986535290.8985796,
+    "capacity_usd": 3487260000.0,
+    "utilisation_pct": 56.9655056
+  },
+  {
+    "scenario": "ST1b",
+    "pb_id": "PB_B",
+    "margin_usd": 211730389.0,
+    "gross_usd": 1006479828.4068584,
+    "capacity_usd": 1946380000.0,
+    "utilisation_pct": 51.7103458
+  },
+  {
+    "scenario": "ST1b",
+    "pb_id": "PB_C",
+    "margin_usd": 304138474.6784742,
+    "gross_usd": 1516398595.0,
+    "capacity_usd": 2763915000.0,
+    "utilisation_pct": 54.8641545
+  },
+  {
+    "scenario": "ST1b",
+    "pb_id": "PB_D",
+    "margin_usd": 831912324.0,
+    "gross_usd": 2929502560.694562,
+    "capacity_usd": 3948127000.0,
+    "utilisation_pct": 74.1998056
+  },
+  {
+    "scenario": "ST2a",
+    "pb_id": "PB_A",
+    "margin_usd": 702211981.0000001,
+    "gross_usd": 2265969085.7125487,
+    "capacity_usd": 3487260000.0,
+    "utilisation_pct": 64.9784956
+  },
+  {
+    "scenario": "ST2a",
+    "pb_id": "PB_B",
+    "margin_usd": 311303456.8225934,
+    "gross_usd": 625306598.0,
+    "capacity_usd": 1946380000.0,
+    "utilisation_pct": 32.1266453
+  },
+  {
+    "scenario": "ST2a",
+    "pb_id": "PB_C",
+    "margin_usd": 469178659.9999996,
+    "gross_usd": 1918436510.9420056,
+    "capacity_usd": 2763915000.0,
+    "utilisation_pct": 69.4101125
+  },
+  {
+    "scenario": "ST2a",
+    "pb_id": "PB_D",
+    "margin_usd": 1107031673.308816,
+    "gross_usd": 2629204080.3454456,
+    "capacity_usd": 3948127000.0,
+    "utilisation_pct": 66.5937058
+  },
+  {
+    "scenario": "ST2b",
+    "pb_id": "PB_A",
+    "margin_usd": 702211981.0000002,
+    "gross_usd": 2303645918.0015616,
+    "capacity_usd": 3487260000.0,
+    "utilisation_pct": 66.0589092
+  },
+  {
+    "scenario": "ST2b",
+    "pb_id": "PB_B",
+    "margin_usd": 263540440.6377775,
+    "gross_usd": 795652645.4154646,
+    "capacity_usd": 1946380000.0,
+    "utilisation_pct": 40.8785872
+  },
+  {
+    "scenario": "ST2b",
+    "pb_id": "PB_C",
+    "margin_usd": 469178659.9999999,
+    "gross_usd": 2267848394.5438223,
+    "capacity_usd": 2763915000.0,
+    "utilisation_pct": 82.0520311
+  },
+  {
+    "scenario": "ST2b",
+    "pb_id": "PB_D",
+    "margin_usd": 831912323.9999996,
+    "gross_usd": 2071769317.0391517,
+    "capacity_usd": 3948127000.0,
+    "utilisation_pct": 52.4747385
+  },
+  {
+    "scenario": "ST3",
+    "pb_id": "PB_A",
+    "margin_usd": 702211981.0,
+    "gross_usd": 2915444825.9410553,
+    "capacity_usd": 3487260000.0,
+    "utilisation_pct": 83.6027376
+  },
+  {
+    "scenario": "ST3",
+    "pb_id": "PB_B",
+    "margin_usd": 623239932.6631986,
+    "gross_usd": 1759556449.0589445,
+    "capacity_usd": 1946380000.0,
+    "utilisation_pct": 90.4014863
+  },
+  {
+    "scenario": "ST3",
+    "pb_id": "PB_C",
+    "margin_usd": 469178659.9999999,
+    "gross_usd": 2763915000.0,
+    "capacity_usd": 2763915000.0,
+    "utilisation_pct": 100.0
+  },
+  {
+    "scenario": "ST3",
+    "pb_id": "PB_D",
+    "margin_usd": 0.0,
+    "gross_usd": 0.0,
+    "capacity_usd": 0.0,
+    "utilisation_pct": 0.0
+  },
+  {
+    "scenario": "ST4",
+    "pb_id": "PB_A",
+    "margin_usd": 702211980.9999994,
+    "gross_usd": 2728621275.0000005,
+    "capacity_usd": 3487260000.0,
+    "utilisation_pct": 78.2454212
+  },
+  {
+    "scenario": "ST4",
+    "pb_id": "PB_B",
+    "margin_usd": 860898697.8694639,
+    "gross_usd": 1946380000.0,
+    "capacity_usd": 1946380000.0,
+    "utilisation_pct": 100.0
+  },
+  {
+    "scenario": "ST4",
+    "pb_id": "PB_C",
+    "margin_usd": 663299430.398439,
+    "gross_usd": 2763914999.9999995,
+    "capacity_usd": 2763915000.0,
+    "utilisation_pct": 100.0
+  },
+  {
+    "scenario": "ST4",
+    "pb_id": "PB_D",
+    "margin_usd": 0.0,
+    "gross_usd": 0.0,
+    "capacity_usd": 0.0,
+    "utilisation_pct": 0.0
+  }
+]

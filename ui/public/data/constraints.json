@@ -1,0 +1,1842 @@
+[
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS001",
+    "limit_usd": 49239223,
+    "used_usd": 49239223,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.000365057753129104
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS002",
+    "limit_usd": 30530247,
+    "used_usd": 30530247,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.007713074250000007
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS003",
+    "limit_usd": 105820016,
+    "used_usd": 88531620,
+    "slack_usd": 17288396,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS004",
+    "limit_usd": 8538587,
+    "used_usd": 8538587,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 2.6596024999999643e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS005",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS006",
+    "limit_usd": 12693431,
+    "used_usd": 12258101.999999998,
+    "slack_usd": 435329.00000000186,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS007",
+    "limit_usd": 331829771,
+    "used_usd": 0,
+    "slack_usd": 331829771,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS008",
+    "limit_usd": 418999659,
+    "used_usd": 0,
+    "slack_usd": 418999659,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS009",
+    "limit_usd": 22870663,
+    "used_usd": 7187048.000000006,
+    "slack_usd": 15683614.999999994,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS010",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS011",
+    "limit_usd": 490352375,
+    "used_usd": 0,
+    "slack_usd": 490352375,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS012",
+    "limit_usd": 37413444,
+    "used_usd": 37413444,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0005936576943125827
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS013",
+    "limit_usd": 120658583,
+    "used_usd": 120658583,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.00018210056000000016
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS014",
+    "limit_usd": 1116498,
+    "used_usd": 838088,
+    "slack_usd": 278410,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS015",
+    "limit_usd": 27786059,
+    "used_usd": 27786059,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.021975557747908533
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS016",
+    "limit_usd": 3416500,
+    "used_usd": 3018433.9999999995,
+    "slack_usd": 398066.00000000047,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS017",
+    "limit_usd": 10080772,
+    "used_usd": 10080772,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.01067793628948868
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS018",
+    "limit_usd": 22601353,
+    "used_usd": 22601353,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0004467433
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS019",
+    "limit_usd": 44117291,
+    "used_usd": 44117291,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0015425221275872847
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS020",
+    "limit_usd": 124494414,
+    "used_usd": 124494414,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0010412421400000013
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS021",
+    "limit_usd": 29115211,
+    "used_usd": 0,
+    "slack_usd": 29115211,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS022",
+    "limit_usd": 66098081,
+    "used_usd": 0,
+    "slack_usd": 66098081,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS023",
+    "limit_usd": 3210472,
+    "used_usd": 2270878,
+    "slack_usd": 939594,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS024",
+    "limit_usd": 227504331,
+    "used_usd": 0,
+    "slack_usd": 227504331,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS025",
+    "limit_usd": 2290478,
+    "used_usd": 2290478,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0003905237799999993
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS026",
+    "limit_usd": 22314629,
+    "used_usd": 22314629,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.001296181710413056
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS027",
+    "limit_usd": 9612762,
+    "used_usd": 6318516.000000002,
+    "slack_usd": 3294245.999999998,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS028",
+    "limit_usd": 255439369,
+    "used_usd": 0,
+    "slack_usd": 255439369,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS029",
+    "limit_usd": 505988048,
+    "used_usd": 0,
+    "slack_usd": 505988048,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS030",
+    "limit_usd": 92709683,
+    "used_usd": 0,
+    "slack_usd": 92709683,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS031",
+    "limit_usd": 72655895,
+    "used_usd": 39487049,
+    "slack_usd": 33168846,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS032",
+    "limit_usd": 426344960,
+    "used_usd": 0,
+    "slack_usd": 426344960,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS033",
+    "limit_usd": 171588926,
+    "used_usd": 0,
+    "slack_usd": 171588926,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS034",
+    "limit_usd": 113252243,
+    "used_usd": 0,
+    "slack_usd": 113252243,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS035",
+    "limit_usd": 161390183,
+    "used_usd": 0,
+    "slack_usd": 161390183,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS036",
+    "limit_usd": 466353773,
+    "used_usd": 0,
+    "slack_usd": 466353773,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS037",
+    "limit_usd": 581819718,
+    "used_usd": 0,
+    "slack_usd": 581819718,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS038",
+    "limit_usd": 231001305,
+    "used_usd": 0,
+    "slack_usd": 231001305,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS039",
+    "limit_usd": 187968619,
+    "used_usd": 0,
+    "slack_usd": 187968619,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "ISS040",
+    "limit_usd": 500713093,
+    "used_usd": 0,
+    "slack_usd": 500713093,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "SOV01",
+    "limit_usd": 9437918,
+    "used_usd": 9437918,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0003013881000000002
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "SOV02",
+    "limit_usd": 28080066,
+    "used_usd": 28080066,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 7.87079593272109e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "SOV03",
+    "limit_usd": 230172746,
+    "used_usd": 0,
+    "slack_usd": 230172746,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_A",
+    "issuer_id": "SOV04",
+    "limit_usd": 498132867,
+    "used_usd": 0,
+    "slack_usd": 498132867,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS001",
+    "limit_usd": 55743242,
+    "used_usd": 14955977,
+    "slack_usd": 40787265,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS002",
+    "limit_usd": 32565330,
+    "used_usd": 32565330,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.02185286788219935
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS003",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS004",
+    "limit_usd": 10397274,
+    "used_usd": 10397274,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0005259120058357594
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS005",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS006",
+    "limit_usd": 8281855,
+    "used_usd": 8281854.999999999,
+    "slack_usd": 9.313225746154785e-10,
+    "binding": true,
+    "dual_usd_per_usd": 9.75104580418592e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS007",
+    "limit_usd": 20104536,
+    "used_usd": 0,
+    "slack_usd": 20104536,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS008",
+    "limit_usd": 443566290,
+    "used_usd": 0,
+    "slack_usd": 443566290,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS009",
+    "limit_usd": 29678052,
+    "used_usd": 29678052,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.01787233162200993
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS010",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS011",
+    "limit_usd": 355627058,
+    "used_usd": 0,
+    "slack_usd": 355627058,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS012",
+    "limit_usd": 32402924,
+    "used_usd": 7006377.999999999,
+    "slack_usd": 25396546,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS013",
+    "limit_usd": 140799436,
+    "used_usd": 140799436,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0002785848368277333
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS014",
+    "limit_usd": 656059,
+    "used_usd": 656059,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0004994596455463178
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS015",
+    "limit_usd": 25489503,
+    "used_usd": 10357544.000000002,
+    "slack_usd": 15131958.999999998,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS016",
+    "limit_usd": 3864369,
+    "used_usd": 3864369,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0005004097178549019
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS017",
+    "limit_usd": 8906405,
+    "used_usd": 8061651.999999999,
+    "slack_usd": 844753.0000000009,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS018",
+    "limit_usd": 19767867,
+    "used_usd": 19767867,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0010637104095128954
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS019",
+    "limit_usd": 55794545,
+    "used_usd": 17102832,
+    "slack_usd": 38691713,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS020",
+    "limit_usd": 115495761,
+    "used_usd": 115495761,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0010501103023154948
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS021",
+    "limit_usd": 233798579,
+    "used_usd": 0,
+    "slack_usd": 233798579,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS022",
+    "limit_usd": 135794471,
+    "used_usd": 0,
+    "slack_usd": 135794471,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS023",
+    "limit_usd": 3041679,
+    "used_usd": 3041679,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0003551687207348908
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS024",
+    "limit_usd": 561586549,
+    "used_usd": 0,
+    "slack_usd": 561586549,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS025",
+    "limit_usd": 1850809,
+    "used_usd": 1850809,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0007802092101402412
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS026",
+    "limit_usd": 20602555,
+    "used_usd": 1724512.000000003,
+    "slack_usd": 18878042.999999996,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS027",
+    "limit_usd": 10946203,
+    "used_usd": 10946203,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 8.716892417840155e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS028",
+    "limit_usd": 123570626,
+    "used_usd": 0,
+    "slack_usd": 123570626,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS029",
+    "limit_usd": 101077843,
+    "used_usd": 0,
+    "slack_usd": 101077843,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS030",
+    "limit_usd": 483446718,
+    "used_usd": 0,
+    "slack_usd": 483446718,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS031",
+    "limit_usd": 81490621,
+    "used_usd": 71551371,
+    "slack_usd": 9939250,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS032",
+    "limit_usd": 291620871,
+    "used_usd": 0,
+    "slack_usd": 291620871,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS033",
+    "limit_usd": 481637919,
+    "used_usd": 0,
+    "slack_usd": 481637919,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS034",
+    "limit_usd": 467932753,
+    "used_usd": 0,
+    "slack_usd": 467932753,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS035",
+    "limit_usd": 582621643,
+    "used_usd": 0,
+    "slack_usd": 582621643,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS036",
+    "limit_usd": 38445358,
+    "used_usd": 0,
+    "slack_usd": 38445358,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS037",
+    "limit_usd": 505833233,
+    "used_usd": 0,
+    "slack_usd": 505833233,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS038",
+    "limit_usd": 354811726,
+    "used_usd": 0,
+    "slack_usd": 354811726,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS039",
+    "limit_usd": 497159592,
+    "used_usd": 0,
+    "slack_usd": 497159592,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "ISS040",
+    "limit_usd": 392121301,
+    "used_usd": 0,
+    "slack_usd": 392121301,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "SOV01",
+    "limit_usd": 9921973,
+    "used_usd": 9921973,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 2.6456366643972675e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "SOV02",
+    "limit_usd": 19557544,
+    "used_usd": 7135926.000000001,
+    "slack_usd": 12421618,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "SOV03",
+    "limit_usd": 185699008,
+    "used_usd": 0,
+    "slack_usd": 185699008,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_B",
+    "issuer_id": "SOV04",
+    "limit_usd": 29009273,
+    "used_usd": 0,
+    "slack_usd": 29009273,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS001",
+    "limit_usd": 51695637,
+    "used_usd": 51695637,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0006116324031291045
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS002",
+    "limit_usd": 30374624,
+    "used_usd": 30374624,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.01690954540000001
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS003",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS004",
+    "limit_usd": 12354674,
+    "used_usd": 1917968.0000000019,
+    "slack_usd": 10436705.999999998,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS005",
+    "limit_usd": 128323201,
+    "used_usd": 104525451,
+    "slack_usd": 23797750,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS006",
+    "limit_usd": 10020729,
+    "used_usd": 0,
+    "slack_usd": 10020729,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS007",
+    "limit_usd": 459072746,
+    "used_usd": 0,
+    "slack_usd": 459072746,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS008",
+    "limit_usd": 145998244,
+    "used_usd": 0,
+    "slack_usd": 145998244,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS009",
+    "limit_usd": 21798087,
+    "used_usd": 0,
+    "slack_usd": 21798087,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS010",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS011",
+    "limit_usd": 196493205,
+    "used_usd": 0,
+    "slack_usd": 196493205,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS012",
+    "limit_usd": 35224030,
+    "used_usd": 35224030,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0003457683193125831
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS013",
+    "limit_usd": 137408665,
+    "used_usd": 57484236,
+    "slack_usd": 79924429,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS014",
+    "limit_usd": 849107,
+    "used_usd": 0,
+    "slack_usd": 849107,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS015",
+    "limit_usd": 21419140,
+    "used_usd": 21419140,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.006119372422908519
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS016",
+    "limit_usd": 2775306,
+    "used_usd": 0,
+    "slack_usd": 2775306,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS017",
+    "limit_usd": 9688835,
+    "used_usd": 1627108.000000001,
+    "slack_usd": 8061726.999999999,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS018",
+    "limit_usd": 25362951,
+    "used_usd": 12267828,
+    "slack_usd": 13095123,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS019",
+    "limit_usd": 47786388,
+    "used_usd": 47786388,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0012724734025872846
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS020",
+    "limit_usd": 137808064,
+    "used_usd": 52145805.00000001,
+    "slack_usd": 85662259,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS021",
+    "limit_usd": 442022527,
+    "used_usd": 0,
+    "slack_usd": 442022527,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS022",
+    "limit_usd": 51921217,
+    "used_usd": 0,
+    "slack_usd": 51921217,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS023",
+    "limit_usd": 3209841,
+    "used_usd": 0,
+    "slack_usd": 3209841,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS024",
+    "limit_usd": 350747136,
+    "used_usd": 0,
+    "slack_usd": 350747136,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS025",
+    "limit_usd": 2534458,
+    "used_usd": 935537.0000000009,
+    "slack_usd": 1598920.999999999,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS026",
+    "limit_usd": 16104545,
+    "used_usd": 16104545.000000002,
+    "slack_usd": -1.862645149230957e-09,
+    "binding": true,
+    "dual_usd_per_usd": 0.0008387258854130563
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS027",
+    "limit_usd": 8571027,
+    "used_usd": 0,
+    "slack_usd": 8571027,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS028",
+    "limit_usd": 540642429,
+    "used_usd": 0,
+    "slack_usd": 540642429,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS029",
+    "limit_usd": 387513297,
+    "used_usd": 0,
+    "slack_usd": 387513297,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS030",
+    "limit_usd": 435417545,
+    "used_usd": 0,
+    "slack_usd": 435417545,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS031",
+    "limit_usd": 75619600,
+    "used_usd": 75619600,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 5.642421250000014e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS032",
+    "limit_usd": 300887851,
+    "used_usd": 0,
+    "slack_usd": 300887851,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS033",
+    "limit_usd": 455808742,
+    "used_usd": 0,
+    "slack_usd": 455808742,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS034",
+    "limit_usd": 354525476,
+    "used_usd": 0,
+    "slack_usd": 354525476,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS035",
+    "limit_usd": 484282454,
+    "used_usd": 0,
+    "slack_usd": 484282454,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS036",
+    "limit_usd": 574716944,
+    "used_usd": 0,
+    "slack_usd": 574716944,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS037",
+    "limit_usd": 22453659,
+    "used_usd": 0,
+    "slack_usd": 22453659,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS038",
+    "limit_usd": 364750925,
+    "used_usd": 0,
+    "slack_usd": 364750925,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS039",
+    "limit_usd": 458928889,
+    "used_usd": 0,
+    "slack_usd": 458928889,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "ISS040",
+    "limit_usd": 466502227,
+    "used_usd": 0,
+    "slack_usd": 466502227,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "SOV01",
+    "limit_usd": 10054328,
+    "used_usd": 4278757.999999998,
+    "slack_usd": 5775570.000000002,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "SOV02",
+    "limit_usd": 20710499,
+    "used_usd": 20710499,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.00042357220932721094
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "SOV03",
+    "limit_usd": 62882067,
+    "used_usd": 0,
+    "slack_usd": 62882067,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_C",
+    "issuer_id": "SOV04",
+    "limit_usd": 20311539,
+    "used_usd": 0,
+    "slack_usd": 20311539,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS001",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS002",
+    "limit_usd": 26298381,
+    "used_usd": 4943344.000000003,
+    "slack_usd": 21355036.999999996,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS003",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS004",
+    "limit_usd": 10179509,
+    "used_usd": 10179509,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0005820109250000001
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS005",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS006",
+    "limit_usd": 7604329,
+    "used_usd": 7604329,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 8.854418000000001e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS007",
+    "limit_usd": 96388023,
+    "used_usd": 0,
+    "slack_usd": 96388023,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS008",
+    "limit_usd": 381696609,
+    "used_usd": 0,
+    "slack_usd": 381696609,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS009",
+    "limit_usd": 22543509,
+    "used_usd": 22543509,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0027783840399999986
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS010",
+    "limit_usd": 52397001,
+    "used_usd": 42303694,
+    "slack_usd": 10093307,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS011",
+    "limit_usd": 409186383,
+    "used_usd": 0,
+    "slack_usd": 409186383,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS012",
+    "limit_usd": 24458655,
+    "used_usd": 24458655,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0009616485443125831
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS013",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS014",
+    "limit_usd": 1024426,
+    "used_usd": 1024425.9999999999,
+    "slack_usd": 1.1641532182693481e-10,
+    "binding": true,
+    "dual_usd_per_usd": 4.061832000000032e-05
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS015",
+    "limit_usd": 20597058,
+    "used_usd": 0,
+    "slack_usd": 20597058,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS016",
+    "limit_usd": 3358637,
+    "used_usd": 3358637,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 9.36580000000023e-06
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS017",
+    "limit_usd": 6346332,
+    "used_usd": 6346332,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.015271939469488679
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS018",
+    "limit_usd": 18433443,
+    "used_usd": 18433443.000000004,
+    "slack_usd": -3.725290298461914e-09,
+    "binding": true,
+    "dual_usd_per_usd": 0.0011171739800000002
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS019",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS020",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS021",
+    "limit_usd": 84925577,
+    "used_usd": 0,
+    "slack_usd": 84925577,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS022",
+    "limit_usd": 381576633,
+    "used_usd": 0,
+    "slack_usd": 381576633,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS023",
+    "limit_usd": 2593232,
+    "used_usd": 2593232,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.00012111621000000034
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS024",
+    "limit_usd": 116434027,
+    "used_usd": 0,
+    "slack_usd": 116434027,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS025",
+    "limit_usd": 2412059,
+    "used_usd": 2412059,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0010315252199999997
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS026",
+    "limit_usd": 15861860,
+    "used_usd": 15861860,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.0016440707354130565
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS027",
+    "limit_usd": 6575570,
+    "used_usd": 6575570,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": 0.00024365807000000016
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS028",
+    "limit_usd": 469269173,
+    "used_usd": 0,
+    "slack_usd": 469269173,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS029",
+    "limit_usd": 366394789,
+    "used_usd": 0,
+    "slack_usd": 366394789,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS030",
+    "limit_usd": 440721623,
+    "used_usd": 0,
+    "slack_usd": 440721623,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS031",
+    "limit_usd": 0,
+    "used_usd": 0,
+    "slack_usd": 0,
+    "binding": true,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS032",
+    "limit_usd": 437510372,
+    "used_usd": 0,
+    "slack_usd": 437510372,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS033",
+    "limit_usd": 354766731,
+    "used_usd": 0,
+    "slack_usd": 354766731,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS034",
+    "limit_usd": 399643970,
+    "used_usd": 0,
+    "slack_usd": 399643970,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS035",
+    "limit_usd": 270778237,
+    "used_usd": 0,
+    "slack_usd": 270778237,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS036",
+    "limit_usd": 300972931,
+    "used_usd": 0,
+    "slack_usd": 300972931,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS037",
+    "limit_usd": 533288290,
+    "used_usd": 0,
+    "slack_usd": 533288290,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS038",
+    "limit_usd": 227695521,
+    "used_usd": 0,
+    "slack_usd": 227695521,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS039",
+    "limit_usd": 88615075,
+    "used_usd": 0,
+    "slack_usd": 88615075,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "ISS040",
+    "limit_usd": 65594487,
+    "used_usd": 0,
+    "slack_usd": 65594487,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "SOV01",
+    "limit_usd": 14116366,
+    "used_usd": 14116365.999999998,
+    "slack_usd": 1.862645149230957e-09,
+    "binding": true,
+    "dual_usd_per_usd": 0.0002781678
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "SOV02",
+    "limit_usd": 19942087,
+    "used_usd": 0,
+    "slack_usd": 19942087,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "SOV03",
+    "limit_usd": 177009985,
+    "used_usd": 0,
+    "slack_usd": 177009985,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "borrow",
+    "pb_id": "PB_D",
+    "issuer_id": "SOV04",
+    "limit_usd": 205792907,
+    "used_usd": 0,
+    "slack_usd": 205792907,
+    "binding": false,
+    "dual_usd_per_usd": null
+  },
+  {
+    "block": "capacity",
+    "pb_id": "PB_A",
+    "issuer_id": null,
+    "limit_usd": 3487260000,
+    "used_usd": 1930667778,
+    "slack_usd": 1556592222,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "capacity",
+    "pb_id": "PB_B",
+    "issuer_id": null,
+    "limit_usd": 1946380000,
+    "used_usd": 1085375263.4743679,
+    "slack_usd": 861004736.5256321,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "capacity",
+    "pb_id": "PB_C",
+    "issuer_id": null,
+    "limit_usd": 2763915000,
+    "used_usd": 1510847983,
+    "slack_usd": 1253067017,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "capacity",
+    "pb_id": "PB_D",
+    "issuer_id": null,
+    "limit_usd": 3948127000,
+    "used_usd": 2912025250.525632,
+    "slack_usd": 1036101749.4743681,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "counterparty",
+    "pb_id": "PB_A",
+    "issuer_id": null,
+    "limit_usd": 702211981,
+    "used_usd": 477120106.135151,
+    "slack_usd": 225091874.86484897,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "counterparty",
+    "pb_id": "PB_B",
+    "issuer_id": null,
+    "limit_usd": 211730389,
+    "used_usd": 211730389.00000003,
+    "slack_usd": -2.9802322387695312e-08,
+    "binding": true,
+    "dual_usd_per_usd": 0.002061035227536521
+  },
+  {
+    "block": "counterparty",
+    "pb_id": "PB_C",
+    "issuer_id": null,
+    "limit_usd": 469178660,
+    "used_usd": 293929811.4924746,
+    "slack_usd": 175248848.50752538,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  },
+  {
+    "block": "counterparty",
+    "pb_id": "PB_D",
+    "issuer_id": null,
+    "limit_usd": 831912324,
+    "used_usd": 764910552.8356894,
+    "slack_usd": 67001771.164310575,
+    "binding": false,
+    "dual_usd_per_usd": 0
+  }
+]

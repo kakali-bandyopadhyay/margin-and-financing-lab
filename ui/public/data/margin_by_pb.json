@@ -1,0 +1,34 @@
+[
+  {
+    "pb_id": "PB_A",
+    "margin_usd": 477120106.135151,
+    "counterparty_limit_usd": 702211981,
+    "headroom_usd": 225091874.86484897,
+    "used_pct": 67.94530982733988,
+    "share_total_pct": 27.300028695101503
+  },
+  {
+    "pb_id": "PB_B",
+    "margin_usd": 211730389.00000003,
+    "counterparty_limit_usd": 211730389,
+    "headroom_usd": -2.9802322387695312e-08,
+    "used_pct": 100.00000000000001,
+    "share_total_pct": 12.114865043410406
+  },
+  {
+    "pb_id": "PB_C",
+    "margin_usd": 293929811.4924746,
+    "counterparty_limit_usd": 469178660,
+    "headroom_usd": 175248848.50752538,
+    "used_pct": 62.64773668360676,
+    "share_total_pct": 16.818180967241272
+  },
+  {
+    "pb_id": "PB_D",
+    "margin_usd": 764910552.8356894,
+    "counterparty_limit_usd": 831912324,
+    "headroom_usd": 67001771.164310575,
+    "used_pct": 91.94605378098586,
+    "share_total_pct": 43.766925294246825
+  }
+]
