@@ -21,15 +21,13 @@ function currentTab(): TabId {
   return tabs.some((tab) => tab.id === requested) ? requested as TabId : "overview";
 }
 
-function Footer({ data }: { data: AppData }) {
+export function Footer({ data }: { data: Pick<AppData, "run_meta" | "manifest"> }) {
   const exportDate = data.manifest.exported_at_utc.slice(0, 10);
   return (
     <footer className="site-footer">
-      <p>Synthetic data. Illustrative charge policy. Not validated.</p>
+      <p>Synthetic book and broker terms · public market series used only to calibrate rate levels · replayed from committed outputs · not validated</p>
       <p className="footer-links">
-        <a href="https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/README.md">
-          Project boundary
-        </a>
+        <a href="https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/RESULTS.md">Results</a>
         <a href="https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/docs/MODEL_DOC.md">
           Model documentation
         </a>
