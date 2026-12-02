@@ -61,6 +61,7 @@ jobs:
       - run: npx eslint .
       - run: npx vitest run
       - run: npm run build
+      - run: npm run check:dist
       - name: Check built assets for secrets
         run: |
           ! grep -rEn 'sk-[A-Za-z0-9_-]{20,}|api_?key|(^|[^A-Za-z0-9_])\.env([^A-Za-z0-9_]|$)' dist

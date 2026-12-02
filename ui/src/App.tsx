@@ -31,6 +31,7 @@ export function Footer({ data }: { data: Pick<AppData, "run_meta" | "manifest"> 
         <a href="https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/docs/MODEL_DOC.md">
           Model documentation
         </a>
+        <a href="/case-studies/margin-and-financing-lab.html">Case study</a>
       </p>
       <p>Run produced at {data.run_meta.git_head}</p>
       <p>Exported at {data.manifest.export_git_head}, {exportDate}</p>

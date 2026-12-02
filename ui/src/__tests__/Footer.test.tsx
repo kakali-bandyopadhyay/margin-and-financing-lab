@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Footer } from "../App";
 
@@ -26,13 +26,17 @@ describe("Footer", () => {
     )).toBeInTheDocument();
     expect(screen.getByText("Run produced at 9b79274")).toBeInTheDocument();
     expect(screen.getByText("Exported at b7afa0c, 2026-12-01")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Results" })).toHaveAttribute(
-      "href",
+    const links = within(screen.getByRole("contentinfo")).getAllByRole("link");
+    expect(links).toHaveLength(3);
+    expect(links.map((link) => link.textContent?.trim().replace(/\s+/g, " "))).toEqual([
+      "Results",
+      "Model documentation",
+      "Case study",
+    ]);
+    expect(links.map((link) => link.getAttribute("href"))).toEqual([
       "https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/RESULTS.md",
-    );
-    expect(screen.getByRole("link", { name: "Model documentation" })).toHaveAttribute(
-      "href",
       "https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/docs/MODEL_DOC.md",
-    );
+      "/case-studies/margin-and-financing-lab.html",
+    ]);
   });
 });
