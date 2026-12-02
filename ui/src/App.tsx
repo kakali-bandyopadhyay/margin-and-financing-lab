@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { DataLoadError, loadData, type AppData } from "./data/loadData";
 import CalibrationView from "./views/CalibrationView";
 import ConstraintsView from "./views/ConstraintsView";
@@ -15,6 +15,26 @@ const tabs = [
 ] as const;
 
 type TabId = (typeof tabs)[number]["id"];
+
+export function HeroHeader() {
+  return (
+    <header className="cs-hero">
+      <div className="cs-hero-inner">
+        <nav><a href="/?track=quant">← Portfolio</a></nav>
+        <span className="cs-pill">Console · replayed results · synthetic book · public-market calibration</span>
+        <h1>Which limits bind, who carries the margin, and what changes under stress?</h1>
+        <p className="cs-lede">Replays the committed seed-42 run, stress test and calibration – every figure is read from exported result files; nothing is re-run in the browser.</p>
+        <div className="cs-chips"><span>Constraint duals</span><span>PM attribution</span><span>Stress scenarios</span><span>Calibration backtest</span><span>React + TypeScript</span></div>
+        <p className="cs-actions">
+          <a className="cs-btn primary" href="/case-studies/margin-and-financing-lab.html">Read the case study</a>
+          <a className="cs-btn" href="https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/docs/MODEL_DOC.md">Model document</a>
+          <a className="cs-btn" href="https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/RESULTS.md">Results</a>
+          <a className="cs-btn" href="https://github.com/kakali-bandyopadhyay/margin-and-financing-lab">Code</a>
+        </p>
+      </div>
+    </header>
+  );
+}
 
 function currentTab(): TabId {
   const requested = window.location.hash.slice(1);
@@ -82,38 +102,40 @@ export default function App() {
     setActiveTab(tab);
   }, []);
 
+  const appShell = (content: ReactNode) => (
+    <>
+      <HeroHeader />
+      {content}
+    </>
+  );
+
   if (loadError instanceof DataLoadError) {
     const location = loadError.path || "load";
-    return (
+    return appShell(
       <main className="app-shell">
         <section className="error-panel" role="alert" aria-labelledby="load-error-title">
           <h1 id="load-error-title">
             Could not load data/{loadError.file}.json – {location}: {loadError.message}
           </h1>
         </section>
-      </main>
+      </main>,
     );
   }
   if (loadError) {
-    return (
+    return appShell(
       <main className="app-shell">
         <section className="error-panel" role="alert">
           <h1>Could not load application data</h1>
           <p>{loadError.message}</p>
         </section>
-      </main>
+      </main>,
     );
   }
-  if (!data) return <main className="app-shell"><p role="status">Loading…</p></main>;
+  if (!data) return appShell(<main className="app-shell"><p role="status">Loading…</p></main>);
 
   const activeIndex = tabs.findIndex((tab) => tab.id === activeTab);
-  return (
+  return appShell(
     <main className="app-shell">
-      <header className="page-header">
-        <p className="eyebrow">Synthetic research tool</p>
-        <h1>Margin and Financing Lab</h1>
-        <p className="subtitle">Prime-broker allocation, margin use, and financing under stated assumptions.</p>
-      </header>
       <div className="tab-strip" role="tablist" aria-label="Dashboard sections">
         {tabs.map((tab, index) => (
           <button
@@ -155,6 +177,6 @@ export default function App() {
         <ActiveView tab={activeTab} data={data} />
       </section>
       <Footer data={data} />
-    </main>
+    </main>,
   );
 }

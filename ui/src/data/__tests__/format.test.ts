@@ -13,6 +13,12 @@ describe("format helpers", () => {
     expect(usdM(-2.98e-8)).toBe("$0.0m");
   });
 
+  it("places a true minus before the currency for negative million-dollar values", () => {
+    expect(usdM(-104_300_000)).toBe("−$104.3m");
+    expect(usdM(0)).toBe("$0.0m");
+    expect(usdM(null)).toBe("—");
+  });
+
   it("formats four significant figures", () => {
     expect(sig4(0.00036505775)).toBe("0.0003651");
   });

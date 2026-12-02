@@ -7,6 +7,7 @@ const publicData = path.join(root, "public", "data");
 const resultsUrl = "https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/RESULTS.md";
 const modelUrl = "https://github.com/kakali-bandyopadhyay/margin-and-financing-lab/blob/main/docs/MODEL_DOC.md";
 const caseStudyUrl = "/case-studies/margin-and-financing-lab.html";
+const portfolioUrl = "/?track=quant";
 const faviconTags = [
   '<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32">',
   '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">',
@@ -80,8 +81,14 @@ try {
 
   const jsFiles = allFiles.filter((file) => file.endsWith(".js"));
   const bundleText = (await Promise.all(jsFiles.map((file) => readFile(file, "utf8")))).join("\n");
-  for (const url of [resultsUrl, modelUrl, caseStudyUrl]) {
+  for (const url of [resultsUrl, modelUrl, caseStudyUrl, portfolioUrl]) {
     if (!bundleText.includes(url)) fail(`JavaScript bundle is missing footer URL: ${url}`);
+  }
+
+  const cssFiles = allFiles.filter((file) => file.endsWith(".css"));
+  const cssText = (await Promise.all(cssFiles.map((file) => readFile(file, "utf8")))).join("\n");
+  for (const color of ["#0a2e44", "#0f4c6e", "#1a6f9a"]) {
+    if (!cssText.includes(color)) fail(`built CSS is missing hero gradient color: ${color}`);
   }
 
   for (const file of allFiles) {

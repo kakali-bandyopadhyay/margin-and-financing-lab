@@ -4,7 +4,8 @@ export function usdM(value: NullableNumber): string {
   if (value == null) return "—";
   const valueInMillions = Number((value / 1_000_000).toFixed(1));
   const rounded = valueInMillions === 0 ? 0 : valueInMillions;
-  return `$${rounded.toLocaleString("en-US", {
+  const sign = rounded < 0 ? "−" : "";
+  return `${sign}$${Math.abs(rounded).toLocaleString("en-US", {
     minimumFractionDigits: 1,
     maximumFractionDigits: 1,
   })}m`;
