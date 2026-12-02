@@ -41,9 +41,9 @@ export function Footer({ data }: { data: Pick<AppData, "run_meta" | "manifest"> 
 function ActiveView({ tab, data }: { tab: TabId; data: AppData }) {
   switch (tab) {
     case "overview": return <OverviewView data={data} />;
-    case "constraints": return <ConstraintsView />;
+    case "constraints": return <ConstraintsView data={data} />;
     case "pms": return <PmsView data={data} />;
-    case "scenarios": return <ScenariosView />;
+    case "scenarios": return <ScenariosView data={data} />;
     case "calibration": return <CalibrationView data={data} />;
   }
 }

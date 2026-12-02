@@ -71,6 +71,11 @@ tfoot { font-weight: 700; }
 .error-panel h1 { margin: 0 0 8px; font-size: 1.25rem; overflow-wrap: anywhere; }
 .error-panel p { margin: 0; }
 .table-scroll { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 14px 0 2px; }
+.table-controls label { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-weight: 600; }
+.table-controls select { border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); font: inherit; padding: 5px 8px; }
+.sort-button { border: 0; background: none; color: inherit; font: inherit; font-weight: inherit; padding: 0; cursor: pointer; }
+.sort-button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 table { width: 100%; border-collapse: collapse; }
 th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 th { color: var(--muted); font-weight: 650; }
@@ -79,6 +84,12 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 .badge-outline { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; color: var(--muted); }
 .line-amber { border-left: 4px solid var(--amber); }
 .line-red { border-left: 4px solid var(--red); }
+.note-line { margin: 12px 0; padding: 8px 12px; border-radius: 0 6px 6px 0; }
+.note-line.line-amber { background: var(--amber-bg); color: var(--amber); }
+.note-line.line-red { background: var(--red-bg); color: var(--red); }
+.scenario-context .nowrap { white-space: nowrap; }
+.afr-caption { margin-top: 0; }
+.compare-subhead { margin: 24px 0 8px; font-size: 1.05rem; }
 
 @media (max-width: 600px) {
   .app-shell { padding: 24px 14px 36px; }

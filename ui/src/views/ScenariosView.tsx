@@ -1,9 +1,19 @@
-export default function ScenariosView() {
+import ScenarioCompare from "../components/ScenarioCompare";
+import type { AppData } from "../data/loadData";
+
+export default function ScenariosView({
+  data,
+}: {
+  data: Pick<AppData, "stress_summary" | "sensitivity" | "stress_margin_by_pb">;
+}) {
   return (
     <section aria-labelledby="scenarios-title">
       <h2 id="scenarios-title">Scenarios</h2>
-      {/* K1/K2: Kakali replaces this placeholder with <ScenarioCompare data={data} />. */}
-      <p>Component in progress.</p>
+      <ScenarioCompare
+        stress={data.stress_summary}
+        sensitivity={data.sensitivity}
+        stressByPb={data.stress_margin_by_pb}
+      />
     </section>
   );
 }

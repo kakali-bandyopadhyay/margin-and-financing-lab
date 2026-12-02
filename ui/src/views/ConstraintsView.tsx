@@ -1,9 +1,15 @@
-export default function ConstraintsView() {
+import ConstraintTable from "../components/ConstraintTable";
+import type { AppData } from "../data/loadData";
+
+export default function ConstraintsView({
+  data,
+}: {
+  data: Pick<AppData, "constraints" | "constraints_calib">;
+}) {
   return (
     <section aria-labelledby="constraints-title">
       <h2 id="constraints-title">Constraints</h2>
-      {/* K1/K2: Kakali replaces this placeholder with <ConstraintTable rows={data.constraints} />. */}
-      <p>Component in progress.</p>
+      <ConstraintTable rows={data.constraints} calibRows={data.constraints_calib} />
     </section>
   );
 }
