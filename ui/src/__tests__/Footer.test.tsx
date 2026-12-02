@@ -24,8 +24,8 @@ describe("Footer", () => {
     expect(screen.getByText(
       "Synthetic book and broker terms · public market series used only to calibrate rate levels · replayed from committed outputs · not validated",
     )).toBeInTheDocument();
-    expect(screen.getByText("Run produced at 9b79274")).toBeInTheDocument();
-    expect(screen.getByText("Exported at b7afa0c, 2026-12-01")).toBeInTheDocument();
+    expect(screen.getByText("Run produced at 9b79274 · Exported at b7afa0c, 2026-12-01")).toBeInTheDocument();
+    expect(screen.queryByText("Run produced at 9b79274")).toBeNull();
     const links = within(screen.getByRole("contentinfo")).getAllByRole("link");
     expect(links).toHaveLength(3);
     expect(links.map((link) => link.textContent?.trim().replace(/\s+/g, " "))).toEqual([

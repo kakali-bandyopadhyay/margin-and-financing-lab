@@ -1,0 +1,14 @@
+%%{init: {'themeVariables': {'fontSize': '14px'}}}%%
+flowchart LR
+  SRC["Committed seed-42 outputs (CSV + run_meta.json) – reports/run_42, stress_42, calib_42"]
+  EXP["Export – scripts/export_ui_data.py: allowlisted files, calib_summary 5 columns only, dual sign check"]
+  TST["Export test – row counts, every value, exact headers, sha256"]
+  JSON["ui/public/data/*.json + manifest.json (committed)"]
+  LOAD["loadData() – zod schemas; a bad file shows an error panel"]
+  UI["React + TypeScript views – Overview, Constraints, PM attribution, Scenarios, Calibration"]
+  CI["CI ui job – tsc, ESLint, Vitest, build, dist checks, secret grep"]
+  PAGES["GitHub Pages – /demos/mfl-console/"]
+  SRC --> EXP --> JSON --> LOAD --> UI
+  TST -.->|"checks"| EXP
+  UI -->|"vite build → ui/dist, copied to the portfolio repo"| PAGES
+  CI -.->|"gates every push"| UI

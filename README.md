@@ -25,6 +25,15 @@ The stress command writes the pre-registered scenario CSVs to `reports/stress_42
 ## Phase 2b – calibration
 Phase 2b adds an illustrative calibration of the margin rates to public-market proxies: ES 97.5% over assumed margin periods of risk, point-in-time stressed-period weighting with a floor, one scaling factor per product type, and a walk-forward exceedance backtest (results in RESULTS.md §12). The proxies are illustrative, not matched to the instruments, and the exercise is not validated. Reproduction is conditional on re-fetched inputs matching the committed input digest. Authorship: the calibration core and its tests C1–C5 are author-written; the pipeline, fetch tooling, CLI, report and tests C6–C13 are AI-assisted under the author's spec, tests and review (DEVIATIONS D-12).
 
+## Console
+A read-only React/TypeScript console replays the committed seed-42 outputs – primary run, stress scenarios and calibration: constraint duals, PM attribution, stress and sensitivity comparisons, and the calibration backtest. Live: [kakali-bandyopadhyay.github.io/demos/mfl-console/](https://kakali-bandyopadhyay.github.io/demos/mfl-console/).
+
+An export step (`scripts/export_ui_data.py`) copies allowlisted result files to `ui/public/data/` as JSON, with a manifest of source sha256, row counts and the export commit; the calibration level and delta columns are not exported. The browser validates every file with zod and runs no solver, backend or network call, so every number on the page comes from those files. The model is not validated.
+
+![Console data flow](docs/diagrams/console_flow.svg)
+
+Build locally (Node LTS): `cd ui`, `npm ci`, `npx vitest run`, `npm run build`. After a new committed run: `python scripts/export_ui_data.py` (`--check` reports sources without writing).
+
 ## Documents
 - [`docs/MODEL_DOC.md`](docs/MODEL_DOC.md) – model documentation (purpose, methodology, limitations, validation status)
 - [`docs/HAND_WORKED_EXAMPLE.md`](docs/HAND_WORKED_EXAMPLE.md) – the two cases the tests check to the cent
